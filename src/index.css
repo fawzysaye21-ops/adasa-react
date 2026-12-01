@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+/* ألوان وخطوط الموقع: بتستخدمها في الكلاسات، مثلاً bg-brand و text-muted و border-line */
+@theme {
+  --font-sans: "Cairo", ui-sans-serif, system-ui, sans-serif;
+  --color-ink: #0a0a0a;
+  --color-panel: #121212;
+  --color-card: #171717;
+  --color-line: #262626;
+  --color-muted: #9a9a95;
+  --color-brand: #ff6a00;
+  --color-brand-dark: #2a1608;
+  --color-brand-line: #4a2a14;
+  --color-amber: #ff9a1f;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { background-color: var(--color-ink); color: white; font-family: var(--font-sans); }
+}
+
+@utility wrapper {
+  margin-inline: auto;
+  width: 100%;
+  max-width: 1400px;
+  padding-inline: 1.5rem;
+}
+@utility bg-brand-gradient {
+  background-image: linear-gradient(135deg, #ff7a00, #f04e00);
+}
+@utility bg-grid {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  background-size: 75px 75px;
+}
